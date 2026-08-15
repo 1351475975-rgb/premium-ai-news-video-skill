@@ -1,6 +1,6 @@
 interface:
   display_name: "精品AI热点成片"
-  short_description: "每日重搜并制作一条有真实动态素材的AI热点短视频"
-  default_prompt: "Use $producing-premium-ai-news-video to 重新搜索今天的 AI 热点并直接制作一条精品成片。"
+  short_description: "每日重搜并制作带真实动态素材、字幕与封面的精品AI热点短视频"
+  default_prompt: "Use $producing-premium-ai-news-video to 重新搜索今天的 AI 热点并直接制作精品成片、字幕、口播文案和封面。"
 policy:
   allow_implicit_invocation: true
